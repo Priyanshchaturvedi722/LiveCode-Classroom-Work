@@ -1,6 +1,6 @@
 # Problem 3: Q.3 Vehicle System
 
-> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **Submitted** (Evaluation Completed)
+> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **1/1** (5/5 Test Cases Passed)
 
 | Attribute | Details |
 | :--- | :--- |
@@ -8,8 +8,8 @@
 | **Category** | 🔴 Live Lab Problem |
 | **Session Date** | 2026-12-03 |
 | **Problem Type** | complete program |
-| **Score Achieved** | **Submitted** |
-| **Test Evaluation** | Evaluation Completed |
+| **Score Achieved** | **1/1** |
+| **Test Evaluation** | 5/5 Test Cases Passed |
 | **Sync Timestamp** | Thursday, December 3, 2026 at 9:48 AM |
 | **Verified Evaluation** | 🛡️ LiveCode Classroom Telemetry |
 
