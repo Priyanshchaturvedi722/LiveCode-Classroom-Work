@@ -2,7 +2,7 @@
 # Batch: I.O.T 3 Sem Python Lab  2025-29
 # Category: Live Lab Problems
 # Question: Problem 3 (Q.3 Vehicle System)
-# Score: Submitted (Evaluation Completed)
+# Score: 1/1 (5/5 Test Cases Passed)
 # Synced: Thursday, December 3, 2026 at 9:48 AM
 
 class Vehicle:
