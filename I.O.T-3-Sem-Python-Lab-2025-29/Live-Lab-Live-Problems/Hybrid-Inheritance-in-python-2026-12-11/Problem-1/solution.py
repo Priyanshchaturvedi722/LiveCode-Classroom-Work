@@ -2,7 +2,7 @@
 # Batch: I.O.T 3 Sem Python Lab  2025-29
 # Category: Live Lab Problems
 # Question: Problem 1 (Smart Device Hierarchy (Multilevel + Multiple))
-# Score: Submitted (Evaluation Completed)
+# Score: 1/1 (4/4 Test Cases Passed)
 # Synced: Friday, December 11, 2026 at 9:27 AM
 
 class Device:
