@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (Create a Student class with a private variable __marks)
 # Score: 1/1 (5/5 Test Cases Passed)
-# Synced: Thursday, December 17, 2026 at 10:09 AM
+# Synced: Thursday, December 17, 2026 at 10:14 AM
 
 class Student:
     def __init__(self,name,marks):
