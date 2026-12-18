@@ -1,6 +1,6 @@
 # Problem 1: Safe Division (ZeroDivisionError)
 
-> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **0.75/1** (3/4 Test Cases Passed)
+> **Difficulty**: `Easy` | **Language**: `PYTHON` | **Score**: **1/1** (4/4 Test Cases Passed)
 
 | Attribute | Details |
 | :--- | :--- |
@@ -8,9 +8,9 @@
 | **Category** | 🔴 Live Lab Problem |
 | **Session Date** | 2026-12-18 |
 | **Problem Type** | complete program |
-| **Score Achieved** | **0.75/1** |
-| **Test Evaluation** | 3/4 Test Cases Passed |
-| **Sync Timestamp** | Friday, December 18, 2026 at 9:28 AM |
+| **Score Achieved** | **1/1** |
+| **Test Evaluation** | 4/4 Test Cases Passed |
+| **Sync Timestamp** | Friday, December 18, 2026 at 9:29 AM |
 | **Verified Evaluation** | 🛡️ LiveCode Classroom Telemetry |
 
 ## 📋 Problem Statement
