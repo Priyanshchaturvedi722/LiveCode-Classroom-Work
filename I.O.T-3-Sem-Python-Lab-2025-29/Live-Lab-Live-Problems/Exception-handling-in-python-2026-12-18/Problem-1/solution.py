@@ -2,8 +2,8 @@
 # Batch: I.O.T 3 Sem Python Lab  2025-29
 # Category: Live Lab Problems
 # Question: Problem 1 (Safe Division (ZeroDivisionError))
-# Score: 0.75/1 (3/4 Test Cases Passed)
-# Synced: Friday, December 18, 2026 at 9:28 AM
+# Score: 1/1 (4/4 Test Cases Passed)
+# Synced: Friday, December 18, 2026 at 9:29 AM
 
 num1=int(input("Enter the first number:"))
 num2=int(input("Enter the second number"))
